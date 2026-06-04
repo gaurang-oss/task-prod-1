@@ -2,6 +2,9 @@
 
 ## Objective
 
+https://drive.google.com/file/d/1mkwuMyIuSuVNmeez8kxuj_mYWiBWYeKO/view?usp=sharing
+
+
 Follow the provided Figma design and recreate it as accurately as possible using Antigravity through structured prompt engineering. The goal is to achieve pixel-perfect visual parity with the original design while maintaining clean component structure and responsive behavior.
 
 ---
